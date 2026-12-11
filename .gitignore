@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.agents/
+.aws/
+.codex/
+.env
+.env.*
+*.zip
+data/*
+results/*
+!results/.gitkeep
+!results/trainings.csv
+!results/*/
+results/*/*
+!results/*/history.csv
